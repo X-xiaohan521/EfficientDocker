@@ -213,3 +213,67 @@ docker login -u <USERNAME> -p <PASSWORD> <REGISTRY>
 docker tag <Image ID> <Image Tag>
 docker push <Image Tag>
 ```
+
+## 命名卷 `Named Volumes`
+### 创建
+
+```bash
+docker volume create named_volume
+```
+
+### 查看
+```bash
+docker volume ls
+docker volume inspect named_volume
+```
+
+### 挂载
+
+#### docker run
+```bash
+docker run -v named_volume:/path/in/container
+```
+
+#### docker compose
+
+```yaml
+volumes:
+  named_volume:
+    external: true
+
+service:
+  db:
+    volumes:
+      - named_volume:/path/in/container
+```
+
+### 存储位置
+```
+/var/lib/docker/volumes/
+```
+
+## 挂载卷 `Bind mounts`
+### 挂载
+
+```bash
+docker run -v /path/on/host:/path/in/container[:ro]
+```
+```yaml
+service:
+  db:
+    volumes:
+      - /path/on/host:/path/in/container[:ro]
+```
+
+## 临时卷 `tmpfs mounts`
+> 仅 Linux 支持此功能
+### 挂载
+
+```bash
+docker run --name debian-test -it \
+--tmpfs /data:size=64m,mode=1777 \
+debian:latest /bin/bash
+```
+
+> 所有选项参考：https://docs.docker.com/engine/storage/tmpfs/#options-for---tmpfs
+
