@@ -195,6 +195,19 @@ docker run -it -d --name hello-web -p 8080:8080 hello-web:latest /srv/hello-web
 docker build /path/to/folder/that/contains/Dockerfile
 ```
 
+## 镜像生命周期
+### 查看
+
+```bash
+docker image ls
+docker image inspect <image_tag>
+```
+
+### 移除
+```bash
+docker rmi <image_tag>
+```
+
 ## 向 Registry 上传 Image
 ### 1. 选择 Registry
 > Docker Hub / GHCR / 阿里云镜像仓库
