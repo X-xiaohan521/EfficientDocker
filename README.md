@@ -10,7 +10,9 @@
 
 [【高效 Docker】04 - Docker Compose - compose.yml, portainer stack, gitea astrbot 部署](https://www.bilibili.com/video/BV1hoJm6MEvG/)
 
-[【高效 Docker】05 - Image 镜像 - A Part - 镜像结构、image layer、构建镜像、Dockerfile 详解](https://www.bilibili.com/video/BV1QFxc6pEDs/?share_source=copy_web&vd_source=47fc14225eaa66bfcf4c7c5650e950cc)
+[【高效 Docker】05 - Image 镜像 - A Part - 镜像结构、image layer、构建镜像、Dockerfile 详解](https://www.bilibili.com/video/BV1QFxc6pEDs/)
+
+[【高效 Docker】06 - Docker IO: Volume & Network - Volume 详解，命名卷、挂载卷、临时卷](https://www.bilibili.com/video/BV1Y3mfzdEBQ/)
 
 ---
 
